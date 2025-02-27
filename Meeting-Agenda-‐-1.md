@@ -1,7 +1,4 @@
-Meeting Agenda
-=============================
-
-Date/Location: 26-February-2025 at 10:00 in Discord
+**Date/Location**: 26-February-2025 at 10:00 in Discord
 
 Information Updates/Reminders
 =============================
