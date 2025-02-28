@@ -7,6 +7,8 @@ Samiha Islam Neha		- 2021669642
 Maria Chowdhury Prianka		- 2122163642
 Rejmin Islam			- 2211584042
 
+PDF: [SRS.pdf](https://github.com/user-attachments/files/19028168/SRS.pdf)
+
 North South University
 Software Engineering (CSE - 327)
 
@@ -147,7 +149,7 @@ Users can view their shopping cart's summarized version and see the total cost.
 Users can apply discount coupon codes.
 Users can choose a payment method.
 Users are asked to log in or sign up if not logged in.
-[SRS.pdf](https://github.com/user-attachments/files/19028168/SRS.pdf)
+
 
 Users see an error if the address and phone number are missing (mandatory fields).
 
@@ -200,24 +202,28 @@ Users can directly add items to the cart from the wishlist and save time.
 Users must be logged in to add items to the wishlist.
 
 ## 3.2 Non-Functional Requirements 
-### Performance
+### 1. Performance
 The website should load within 3 seconds on a standard broadband connection.
 Product search, cart updates, and checkout should be completed in ≤3 seconds.
-Security
+
+### 2. Security
 
 Data Protection: Safe customer personal information (name, address, payment details, phone number) database and restrict access to authorized personnel.
 Authentication: Require strong passwords (minimum 8 characters, uppercase, lowercase, numbers, symbols).
 Data Integrity: Prevent unauthorized modifications.
 Order confirmation notification to email.
-Usability
+
+### 3. Usability
 
 The website should have a user-friendly, intuitive interface with clear navigation.
 It should be fully responsive, ensuring smooth functionality on desktops, tablets, and smartphones.
 Search functionality should be accurate, efficient, and allow sorting and filtering of results.
-Reliability
+
+### 4. Reliability
 
 The website should be reliable and robust.
 The website must handle expected or non-expected errors in ways that prevent loss of information and application crashes.
-Maintainability
+
+### 5. Maintainability
 The codebase should be modular, well-documented, and follow industry coding standards.
 The system should be designed to be easily testable, debuggable, and scalable for future updates.
