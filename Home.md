@@ -4,8 +4,8 @@
 
 # Team Members:
 1. Md. Sakibul Alam Patwary (SP)
-2. Fahmida Amu Prattasha (FP)
-3. Maria Chowdhury Prianka(MP)
+2. Fahmida Amy Prattasha (FP)
+3. Maria Chowdhury Prianka (MP)
 4. Rejmin Islam (RI)
 5. Samiha Islam Neha (SN)
 
