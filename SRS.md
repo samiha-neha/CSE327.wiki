@@ -2,9 +2,13 @@
 Prepared by
 
 Md. Sakibul Alam Patwary	- 2131341042
+
 Fahmida Amy Prattasha		- 2131643042
+
 Samiha Islam Neha		- 2021669642
+
 Maria Chowdhury Prianka		- 2122163642
+
 Rejmin Islam			- 2211584042
 
 PDF: [SRS.pdf](https://github.com/user-attachments/files/19028168/SRS.pdf)
@@ -86,120 +90,151 @@ Third-party email services such as ‘SendGrid’ for notifications.
 
 # Chapter 3
 ## 3.1 Functional Requirements : 
-Title: Secure User Registration and Login
+### 1. Title: Secure User Registration and Login
 As a: Customer
+
 I want to: register and log in securely with ease
+
 So that: I can have access to add items to my cart, have order history, and see personal information.
-Confirmation:
-Users can log in using email and password.
-Users can reset their password using the 'Forgot Password' option and get a reset password link in the email.
-Passwords must have strong security by enforcing restrictions (minimum 8 characters, symbols, uppercase, and lowercase letters).
-An error message is shown if the password is incorrect or the email does not exist.
 
-Title: View Product List
+Confirmation:
+* Users can log in using email and password.
+* Users can reset their password using the 'Forgot Password' option and get a reset password link in the email.
+* Passwords must have strong security by enforcing restrictions (minimum 8 characters, symbols, uppercase, and lowercase letters).
+* An error message is shown if the password is incorrect or the email does not exist.
+
+### 2. Title: View Product List
 As a: Customer
+
 I want to: view all the products available
+
 So that: I can see multiple products at a time
-Confirmation:
-Users can view all the products available.
-Users can see the product name and price with the item’s picture.
-Users can see product options or varieties available on one page.
-Users can easily find similar products.
-Users can select how they want to view the list of products.
-Users see an error message if there is any issue loading the page.
 
-Title: View Details Page
+Confirmation:
+* Users can view all the products available.
+* Users can see the product name and price with the item’s picture.
+* Users can see product options or varieties available on one page.
+* Users can easily find similar products.
+* Users can select how they want to view the list of products.
+* Users see an error message if there is any issue loading the page.
+
+### 3. Title: View Details Page
 As a: Customer
+
 I want to: view detailed information about a specific item
+
 So that: I can make an informed decision and purchase products as per my requirements.
-Confirmation:
-Users can view details of a specific item, including product description, image, and reviews if available.
-Users can add the item to their cart.
-Users can choose the amount they would like to add to their cart.
-Users can easily go back and visit the product list.
-Users can choose to checkout after adding the item to their cart.
-Users see an error message if the item is not available or there is any issue retrieving its information.
 
-Title: Ratings and Reviews
+Confirmation:
+* Users can view details of a specific item, including product description, image, and reviews if available.
+* Users can add the item to their cart.
+* Users can choose the amount they would like to add to their cart.
+* Users can easily go back and visit the product list.
+* Users can choose to checkout after adding the item to their cart.
+* Users see an error message if the item is not available or there is any issue retrieving its information.
+
+### 4. Title: Ratings and Reviews
 As a: Customer
+
 I want to: rate the products I bought and leave reviews
+
 So that: I can share my experience and help other customers make decisions while purchasing.
-Confirmation:
-Only verified buyers can submit reviews to maintain authenticity.
-Users can write a review and rate a product using a star-based system (1-5 stars).
-Users can edit or delete their own reviews.
-Users can see other customers’ ratings and reviews on the product page.
 
-Title: Shopping Cart
+Confirmation:
+* Only verified buyers can submit reviews to maintain authenticity.
+* Users can write a review and rate a product using a star-based system (1-5 stars).
+* Users can edit or delete their own reviews.
+* Users can see other customers’ ratings and reviews on the product page.
+
+### 5. Title: Shopping Cart
 As a: Customer
+
 I want to: add, remove, and update items in my shopping cart
+
 So that: I can manage my purchases before checking out.
-Confirmation:
-Users can add or remove products from their shopping cart from the product page.
-Users can change the quantity of items in their cart.
-Users see a real-time update of the total cost.
-Users are notified if a product in their cart goes out of stock.
 
-Title: Checkout System
+Confirmation:
+* Users can add or remove products from their shopping cart from the product page.
+* Users can change the quantity of items in their cart.
+* Users see a real-time update of the total cost.
+* Users are notified if a product in their cart goes out of stock.
+
+### 6. Title: Checkout System
 As a: Customer
+
 I want to: check my shopping cart and checkout by selecting a payment option
+
 So that: I can purchase and receive my ordered products.
+
 Confirmation:
-Users can view their shopping cart's summarized version and see the total cost.
-Users can apply discount coupon codes.
-Users can choose a payment method.
-Users are asked to log in or sign up if not logged in.
+* Users can view their shopping cart's summarized version and see the total cost.
+* Users can apply discount coupon codes.
+* Users can choose a payment method.
+* Users are asked to log in or sign up if not logged in.
+* Users see an error if the address and phone number are missing (mandatory fields).
 
-
-Users see an error if the address and phone number are missing (mandatory fields).
-
-Title: Order Confirmation
+### 7. Title: Order Confirmation
 As a: Customer
+
 I want to: see summarized order information containing the order number and receive a confirmation email
+
 So that: I can be assured that my purchase was successful.
-Confirmation:
-Users are redirected to the confirmation page on a successful order.
-The order number is displayed on the confirmation page.
-Users receive a confirmation email at their registered email address.
-Users can download the order receipt.
 
-Title: User Profile
+Confirmation:
+* Users are redirected to the confirmation page on a successful order.
+* The order number is displayed on the confirmation page.
+* Users receive a confirmation email at their registered email address.
+* Users can download the order receipt.
+
+### 8. Title: User Profile
 As a: Customer
+
 I want to: have a personal profile where my details will be displayed
+
 So that: I can check and change my personal details if necessary and check my order history.
-Confirmation:
-Users can check their personal profile when they are logged in.
-Users can edit their name, address, phone number, and password.
-Users can check their order history.
 
-Title: Admin Panel
+Confirmation:
+* Users can check their personal profile when they are logged in.
+* Users can edit their name, address, phone number, and password.
+* Users can check their order history.
+
+### 9. Title: Admin Panel
 As an: Admin
+
 I want to: add, edit, or remove products from the catalog
+
 So that: I can keep the product list updated and accurate for customers.
-Confirmation:
-Admins can add new products with details such as name, description, price, images, and stock availability.
-Admins can remove or edit existing product information.
-Admins will see the 'Order Listed Successfully' pop-up when an order is successfully placed.
-Admins see an error message if there is an issue updating the product catalog.
-Admins can update the order processing. 
 
-Title: Order Tracking
+Confirmation:
+* Admins can add new products with details such as name, description, price, images, and stock availability.
+* Admins can remove or edit existing product information.
+* Admins will see the 'Order Listed Successfully' pop-up when an order is successfully placed.
+* Admins see an error message if there is an issue updating the product catalog.
+* Admins can update the order processing. 
+
+### 10. Title: Order Tracking
 As a: Customer
+
 I want to: track the status of my order
-So that: I can know when to expect my delivery.
-Confirmation:
-Users can track the status of their orders (e.g., processing, shipped, delivered).
-Users can view estimated delivery times and any delays.
-Users receive notifications when their order status changes.
 
-Title: Wishlist
-As a: Customer
-I want to: have a wishlist for future purchases
-So that: I can easily remember and save what items I need for my next purchase.
+So that: I can know when to expect my delivery.
+
 Confirmation:
-Users can add items that they wish to purchase later.
-Users can directly add items to the cart from the wishlist and save time.
-Users must be logged in to add items to the wishlist.
+* Users can track the status of their orders (e.g., processing, shipped, delivered).
+* Users can view estimated delivery times and any delays.
+* Users receive notifications when their order status changes.
+
+### 11. Title: Wishlist
+As a: Customer
+
+I want to: have a wishlist for future purchases
+
+So that: I can easily remember and save what items I need for my next purchase.
+
+Confirmation:
+* Users can add items that they wish to purchase later.
+* Users can directly add items to the cart from the wishlist and save time.
+* Users must be logged in to add items to the wishlist.
 
 ## 3.2 Non-Functional Requirements 
 ### 1. Performance
