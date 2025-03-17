@@ -72,19 +72,19 @@ if (this_is_one_thing and
     that_is_another_thing): 
     do_something()
 ```
-### Maximum Line Length
+### Maximum Line Length:
 Limit lines to 79 characters for code and 72 characters for docstrings and comments.
 
 Use parentheses or backslashes for line continuation.
 
-### Blank Lines
+### Blank Lines:
 Use two blank lines to separate top-level functions and classes.
 
 Use one blank line to separate methods within a class.
 
 Use blank lines sparingly within functions to indicate logical sections.
 
-### Imports
+### Imports:
 Group imports in the following order:
 
 Standard library imports.
@@ -110,7 +110,7 @@ from third_party import library
 
 from my_package import my_module
 ```
-### Whitespace
+### Whitespace:
 Use a single space around operators and after commas.
 
 **Example:**
