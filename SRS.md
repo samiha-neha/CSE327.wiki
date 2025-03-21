@@ -117,6 +117,10 @@ Confirmation:
 * Users can easily find similar products.
 * Users can select how they want to view the list of products.
 * Users see an error message if there is any issue loading the page.
+* Users can apply filter to see product list according to their preference style
+* Users can sort the product listing according to their preference 
+* Users can choose to see products of a particular price range.
+
 
 ### 3. Title: View Details Page
 As a: Customer
@@ -132,6 +136,9 @@ Confirmation:
 * Users can easily go back and visit the product list.
 * Users can choose to checkout after adding the item to their cart.
 * Users see an error message if the item is not available or there is any issue retrieving its information.
+* Users can request for an item which is out of stock.
+* Users can see customer feedback for that product 
+
 
 ### 4. Title: Ratings and Reviews
 As a: Customer
@@ -145,6 +152,13 @@ Confirmation:
 * Users can write a review and rate a product using a star-based system (1-5 stars).
 * Users can edit or delete their own reviews.
 * Users can see other customers’ ratings and reviews on the product page.
+* Users can upvote or downvote reviews based on helpfulness.
+* Users can report inappropriate or misleading reviews.
+* Reviews can include images or videos for better clarity.
+* Users receive notifications when someone replies to their review.
+* Admins can moderate and remove fake or abusive reviews.
+* Reviews can be filtered by rating (e.g., highest rated, lowest rated, most recent).
+
 
 ### 5. Title: Shopping Cart
 As a: Customer
@@ -158,6 +172,14 @@ Confirmation:
 * Users can change the quantity of items in their cart.
 * Users see a real-time update of the total cost.
 * Users are notified if a product in their cart goes out of stock.
+* Users can save items in their cart for later purchase.
+* Users can apply discount codes or coupons in the cart.
+* Users can estimate shipping costs before proceeding to checkout.
+* Users can move items from the cart to a wishlist.
+* The cart persists across sessions when logged in.
+* The system suggests related products based on cart items.
+* Users receive alerts for price drops on items in their cart.
+
 
 ### 6. Title: Checkout System
 As a: Customer
@@ -172,6 +194,7 @@ Confirmation:
 * Users can choose a payment method.
 * Users are asked to log in or sign up if not logged in.
 * Users see an error if the address and phone number are missing (mandatory fields).
+* If any voucher is already used before, then show error saying "voucher already redeemed".
 
 ### 7. Title: Order Confirmation
 As a: Customer
@@ -185,6 +208,10 @@ Confirmation:
 * The order number is displayed on the confirmation page.
 * Users receive a confirmation email at their registered email address.
 * Users can download the order receipt.
+* Check stock before order confirmation and give a pop up notification if quantity crosses the stock.
+* Check card balance before order confirmation. 
+* If card not have enough balance, allow multiple payment options and split the amount to multiple payment methods. Otherwise cancel the order.
+
 
 ### 8. Title: User Profile
 As a: Customer
@@ -195,8 +222,13 @@ So that: I can check and change my personal details if necessary and check my or
 
 Confirmation:
 * Users can check their personal profile when they are logged in.
-* Users can edit their name, address, phone number, and password.
+* Users can edit their name, phone number, and password.
+* Users can save multiple addresses and select the current shipping address.
+* Users can save multiple preferred payment methods.
+* Users can check the list of products they reviewed in the past.
 * Users can check their order history.
+* Users can deactivate or delete their accounts.
+
 
 ### 9. Title: Admin Panel
 As an: Admin
@@ -206,11 +238,19 @@ I want to: add, edit, or remove products from the catalog
 So that: I can keep the product list updated and accurate for customers.
 
 Confirmation:
-* Admins can add new products with details such as name, description, price, images, and stock availability.
-* Admins can remove or edit existing product information.
-* Admins will see the 'Order Listed Successfully' pop-up when an order is successfully placed.
-* Admins see an error message if there is an issue updating the product catalog.
-* Admins can update the order processing. 
+* Admins can add new products with details such as name, description, price, images, and stock availability.  
+* Admins can edit existing product information.  
+* Admins can delete products from the catalog.  
+* Admins will see the 'Order Listed Successfully' pop-up when an order is successfully placed.  
+* Admins see an error message if there is an issue updating the product catalog.  
+* Admins can categorize products into different sections for better organization.  
+* Admins can manage product visibility (e.g., hide or feature specific products).
+* Admins receive notifications if stock levels are low.  
+* Admins can archive products instead of deleting them permanently.  
+* Admins can restore archived products if needed.  
+* Admins can set discount prices and promotional offers on products.  
+* Admins can track and log all changes made to product listings.
+ 
 
 ### 10. Title: Order Tracking
 As a: Customer
@@ -220,9 +260,16 @@ I want to: track the status of my order
 So that: I can know when to expect my delivery.
 
 Confirmation:
-* Users can track the status of their orders (e.g., processing, shipped, delivered).
-* Users can view estimated delivery times and any delays.
-* Users receive notifications when their order status changes.
+* Users can track the status of their orders (e.g., processing, shipped, delivered).  
+* Users can view estimated delivery times and any delays.  
+* Users receive notifications when their order status changes.  
+* Users can contact customer support if they face issues with their order. 
+* Users can view a real-time tracking link for their shipment, if available.  
+* Users can check the delivery partner and tracking ID associated with their order.  
+* Users receive updates via email, SMS, or push notifications.  
+* Users can request order cancellations or modifications before the order is shipped.  
+* Users can provide delivery instructions or change the delivery address if the order has not yet been dispatched.
+
 
 ### 11. Title: Wishlist
 As a: Customer
@@ -233,8 +280,11 @@ So that: I can easily remember and save what items I need for my next purchase.
 
 Confirmation:
 * Users can add items that they wish to purchase later.
+* Users can remove items from the wishlist.
 * Users can directly add items to the cart from the wishlist and save time.
+* Users can make organised/categorised wishlists for future use (e.g, 'Weekly Groceries', 'Monthly Groceries', 'Birthday Party').
 * Users must be logged in to add items to the wishlist.
+
 
 ## 3.2 Non-Functional Requirements 
 ### 1. Performance
