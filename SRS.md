@@ -11,7 +11,8 @@ Maria Chowdhury Prianka		- 2122163642
 
 Rejmin Islam			- 2211584042
 
-PDF: [SRS.pdf](https://github.com/user-attachments/files/19028168/SRS.pdf)
+
+PDF: [SRS.pdf](https://github.com/user-attachments/files/19402464/SRS.pdf)
 
 North South University
 Software Engineering (CSE - 327)
@@ -194,7 +195,12 @@ Confirmation:
 * Users can choose a payment method.
 * Users are asked to log in or sign up if not logged in.
 * Users see an error if the address and phone number are missing (mandatory fields).
-* If any voucher is already used before, then show error saying "voucher already redeemed".
+* If the voucher was already used before, then show an error saying “voucher already redeemed”
+* Cannot use more than 2 vouchers for a single purchase
+* Emergency vouchers are only for regular customers. If they are short in money, it will be discounted for that particular order, but the amount will be added to the next order.
+* Have vouchers restricted to specific payment options for possible partnerships for certain periods of time. For example, bkash will have coupon code bkash100, which will only work if the bkash method is used.
+* Show a list of vouchers currently available for use with details such as amount/percentage and requirements.
+
 
 ### 7. Title: Order Confirmation
 As a: Customer
@@ -209,8 +215,12 @@ Confirmation:
 * Users receive a confirmation email at their registered email address.
 * Users can download the order receipt.
 * Check stock before order confirmation and give a pop up notification if quantity crosses the stock.
-* Check card balance before order confirmation. 
-* If card not have enough balance, allow multiple payment options and split the amount to multiple payment methods. Otherwise cancel the order.
+* If an item is out of stock, redirect to a page showing alternative choices to choose from.
+* Check card balance before order confirmation.
+* If the card does not have enough balance, what to do? allow multiple payment options and split the amount into multiple payment methods. Otherwise, cancel the order.
+* The user is provided with a link to track the order's status through email and sms.
+* Check if the voucher is allowed with the selected payment method. If not allowed, show an error message and ask to selected the payment method according to voucher requirement.
+
 
 
 ### 8. Title: User Profile
